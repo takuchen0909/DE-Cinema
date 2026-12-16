@@ -4,6 +4,8 @@ import {initialEntries,assetSrc,entrySummary,coverStyle,defaultAboutImage,type A
 
 import {descriptionParts} from "../lib/description";
 
+import {NewsArticle} from "../components/news-article";
+
 import {EventGallery} from "../components/event-gallery";
 
 const aboutParagraphs = [
@@ -176,7 +178,7 @@ export default function Archive() {
   const item=published.find(entry=>entry.id===detail);
   return <>
     <header className={"site-header"+(headerVisible?" is-visible":"")} aria-hidden={!headerVisible} inert={!headerVisible}><nav aria-label="Main navigation">{sections.map(([id,label])=><button type="button" key={id} onClick={()=>goTo(id)} className={active===id?"active":""} aria-current={active===id?"location":undefined}>{label}</button>)}</nav></header>
-    <main>{adminRequested?<iframe className="admin-frame" title="Archive CMS" src={assetSrc("/admin/index.html")}/>:detail?<article className="article"><button type="button" className="back" onClick={()=>goTo(item?.section==="past"?"past":"news")}>← Back to {item?.section==="past"?"ARCHIVE":"News"}</button>{item?<div className="detail-frame"><EventGallery key={item.id} entry={item}/><div className="detail-body">{item.category&&<p className="category">{item.category}</p>}<h1>{item.title}</h1>{item.date&&<p>{item.date}</p>}{item.description&&<p className="description">{item.section==="past"?descriptionParts(item.description).map((part,index)=>part.href?<a key={index} href={part.href} target="_blank" rel="noopener noreferrer">{part.text}</a>:part.text):item.description}</p>}</div></div>:<h1>Entry not found</h1>}</article>:<>
+    <main>{adminRequested?<iframe className="admin-frame" title="Archive CMS" src={assetSrc("/admin/index.html")}/>:detail?<article className="article"><button type="button" className="back" onClick={()=>goTo(item?.section==="past"?"past":"news")}>← Back to {item?.section==="past"?"ARCHIVE":"News"}</button>{item?(item.section==="news"&&item.article?<NewsArticle entry={item}/>:<div className="detail-frame"><EventGallery key={item.id} entry={item}/><div className="detail-body">{item.category&&<p className="category">{item.category}</p>}<h1>{item.title}</h1>{item.date&&<p>{item.date}</p>}{item.description&&<p className="description">{item.section==="past"?descriptionParts(item.description).map((part,index)=>part.href?<a key={index} href={part.href} target="_blank" rel="noopener noreferrer">{part.text}</a>:part.text):item.description}</p>}</div></div>):<h1>Entry not found</h1>}</article>:<>
       <section ref={heroRef} className="hero" id="home" aria-label="Diaspora East Cinema introduction">
         {!videoFailed&&<video ref={videoRef} className="hero-video" src={assetSrc("/assets/home-video.mp4")} poster={assetSrc("/assets/home-poster.jpg")} muted loop playsInline preload="metadata" onError={()=>setVideoFailed(true)}/>}
         {videoFailed&&<img className="hero-video" src={assetSrc("/assets/home-poster.jpg")} alt=""/>}

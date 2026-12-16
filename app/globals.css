@@ -210,3 +210,28 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .social-email{margin-top:20px;overflow-wrap:anywhere}
 .social-email a{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:380px){.site-header nav{gap:9px;font-size:14px}}
+
+/* Editorial news: a narrow reading column with full-width visual breaks. */
+.news-story{width:100%;overflow-wrap:anywhere}
+.story-header,.story-footer{max-width:700px;margin:0 auto}
+.story-header h1{font-size:clamp(2rem,4.7vw,3.8rem);line-height:1.12;letter-spacing:-.035em;text-wrap:balance}
+.story-meta{display:flex;flex-wrap:wrap;gap:12px 24px;font-size:14px;border-top:1px solid var(--border);padding-top:18px}
+.article .story-intro{font-size:clamp(1.15rem,2.4vw,1.5rem);line-height:1.6;margin:32px 0 40px}
+.story-cover{margin:0 0 48px}
+.story-content{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,700px) minmax(0,1fr);font-size:18px;line-height:1.85}
+.story-block{grid-column:2;min-width:0;margin:0 0 28px;white-space:pre-wrap}
+.story-block p{margin:0 0 24px}.story-block p:last-child{margin-bottom:0}
+.story-block h2,.story-content>h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.35;margin-top:24px}
+.story-content>h2{margin-bottom:24px}
+.story-wide{grid-column:1/-1}
+.story-block img{display:block;width:100%;height:auto}.story-block figure{margin:0}
+.story-block figcaption{font-size:14px;line-height:1.6;margin-top:12px;color:var(--foreground)}
+.story-video{width:100%;aspect-ratio:16/9;border:0;background:#111;display:block}
+.story-content blockquote{border-left:3px solid var(--heading);padding:10px 0 10px 28px;font-size:clamp(1.3rem,3vw,1.9rem);line-height:1.5;color:var(--heading);margin-top:20px;margin-bottom:40px}
+.story-content cite{display:block;font-size:14px;font-style:normal;margin-top:18px;color:var(--foreground)}
+.story-qa{border-top:1px solid var(--border);padding-top:24px}.story-qa h2{margin:0 0 20px}.article .story-speaker{font-size:14px;font-weight:700;letter-spacing:.04em;margin:0 0 10px}
+.story-content hr{width:100%;border:0;border-top:1px solid var(--border);margin:24px 0 40px}
+.news-story a{text-decoration:underline;text-underline-offset:4px}.news-story a:hover{color:var(--heading)}
+.story-footer{margin-top:32px;padding-top:24px;border-top:1px solid var(--border);font-size:14px;white-space:pre-wrap}
+.story-tags{display:flex;gap:8px;flex-wrap:wrap}.story-tags span{padding:5px 12px;border:1px solid var(--border);border-radius:20px}
+@media(max-width:600px){.story-content{font-size:16px}.story-content blockquote{padding-left:18px}.story-cover{margin-bottom:32px}}
