@@ -1,4 +1,5 @@
 {
+  "aboutText": "Diaspora East Cinema is an Amsterdam-based curatorial collective. We are passionate about Sinophone as well as the broader terrains of East Asian and Asian cinema, with a particular (though not exclusive) interest in works that challenge the boundaries of mainstream production and distribution. \n\nThrough the mobility and intangibility of the cinematic screen, seemingly unbound by geography, we bring together filmmakers, cinephiles, and communities through screenings, discussions, film criticism, interviews, and coverage of international film festivals. The word diaspora speaks to the communities we bring together, shaped by diverse histories of migration and the nuanced complexities of displaced life in Europe.",
   "aboutImage": {
     "src": "/assets/screening.webp",
     "zoom": 1,
@@ -1089,5 +1090,5 @@
       "image": "/uploads/f8a03bda60aff769534add25391b1bd6.webp"
     }
   ],
-  "revision": 1797460360784
+  "revision": 1797460603576
 }
