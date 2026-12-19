@@ -544,8 +544,40 @@
       "title": "Zhou Hao Glances Back",
       "category": "UPCOMING",
       "date": "Stay Tuned",
-      "description": "Image, Access, and The Changing Contexts of Seeing",
-      "image": "/uploads/f8a03bda60aff769534add25391b1bd6.webp"
+      "description": "",
+      "image": "/uploads/f8a03bda60aff769534add25391b1bd6.webp",
+      "article": {
+        "kind": "article",
+        "author": "",
+        "intro": "",
+        "credits": "",
+        "tags": "",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "🎬\nFrom classrooms and government offices to police stations, cotton fields, and textile factories, Zhou Hao's camera has long panned the many spaces of Chinese society, observing its people and recording their stories. Pushing back against amnesia, intransparency, and the world's uncertainties. To revisit these works today we see a director emerging with a relational stance, shaped by the competing currents of journalistic ethics, market forces, and state regulation.\n\nThis program brings together six works spanning nearly two decades, revisiting Zhou Hao's documentary practice. Zhou’s films remain faithful to the essence of documentation. Anchored in the present, we invite you not to see these images as transparent indices of China's recent past, but to read against the grain of history as the tectonic plates of Chinese independent documentary continue to shift.\n\nAbout the Director\n\nZhou Hao is a Chinese documentary filmmaker who worked for many years as an investigative journalist and photojournalist. His work focuses on different groups, institutional spaces, and everyday life in Chinese society. Through long-term observation and deep immersion in the field, he captures complex human relationships and social realities.\n\nHis films have been selected for international festivals including the Berlinale, Sundance, and IDFA, and have received numerous major awards. Cotton won Best Documentary at the 51st Golden Horse Awards, and Datong received the Special Jury Award at Sundance.\n\nScreening Details\n📍 January 9–10, 2027\nDe Sien · Utrecht\n\nCurated by Diaspora East Cinema in collaboration with CathayPlay and De Sien. Zhou Hao has also recorded a special interview video for these screenings, sharing the experiences and reflections behind his work.\n\n🎟 Tickets and showtime information are available on the De Sien website."
+          },
+          {
+            "type": "image",
+            "src": "/uploads/b60ca0fe393923e2a7e1a0447f74ecf1.jpg",
+            "alt": "",
+            "caption": "",
+            "wide": true
+          },
+          {
+            "type": "image",
+            "src": "/uploads/b126cf7e9c53f75aee6655837c29bdc1.png",
+            "alt": "",
+            "caption": "",
+            "wide": true
+          }
+        ]
+      },
+      "coverCrop": {
+        "zoom": 1,
+        "x": 43.31541267421603,
+        "y": 50
+      }
     }
   ],
   "published": [
@@ -1086,9 +1118,41 @@
       "title": "Zhou Hao Glances Back",
       "category": "UPCOMING",
       "date": "Stay Tuned",
-      "description": "Image, Access, and The Changing Contexts of Seeing",
-      "image": "/uploads/f8a03bda60aff769534add25391b1bd6.webp"
+      "description": "",
+      "image": "/uploads/f8a03bda60aff769534add25391b1bd6.webp",
+      "article": {
+        "kind": "article",
+        "author": "",
+        "intro": "",
+        "credits": "",
+        "tags": "",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "🎬\nFrom classrooms and government offices to police stations, cotton fields, and textile factories, Zhou Hao's camera has long panned the many spaces of Chinese society, observing its people and recording their stories. Pushing back against amnesia, intransparency, and the world's uncertainties. To revisit these works today we see a director emerging with a relational stance, shaped by the competing currents of journalistic ethics, market forces, and state regulation.\n\nThis program brings together six works spanning nearly two decades, revisiting Zhou Hao's documentary practice. Zhou’s films remain faithful to the essence of documentation. Anchored in the present, we invite you not to see these images as transparent indices of China's recent past, but to read against the grain of history as the tectonic plates of Chinese independent documentary continue to shift.\n\nAbout the Director\n\nZhou Hao is a Chinese documentary filmmaker who worked for many years as an investigative journalist and photojournalist. His work focuses on different groups, institutional spaces, and everyday life in Chinese society. Through long-term observation and deep immersion in the field, he captures complex human relationships and social realities.\n\nHis films have been selected for international festivals including the Berlinale, Sundance, and IDFA, and have received numerous major awards. Cotton won Best Documentary at the 51st Golden Horse Awards, and Datong received the Special Jury Award at Sundance.\n\nScreening Details\n📍 January 9–10, 2027\nDe Sien · Utrecht\n\nCurated by Diaspora East Cinema in collaboration with CathayPlay and De Sien. Zhou Hao has also recorded a special interview video for these screenings, sharing the experiences and reflections behind his work.\n\n🎟 Tickets and showtime information are available on the De Sien website."
+          },
+          {
+            "type": "image",
+            "src": "/uploads/b60ca0fe393923e2a7e1a0447f74ecf1.jpg",
+            "alt": "",
+            "caption": "",
+            "wide": true
+          },
+          {
+            "type": "image",
+            "src": "/uploads/b126cf7e9c53f75aee6655837c29bdc1.png",
+            "alt": "",
+            "caption": "",
+            "wide": true
+          }
+        ]
+      },
+      "coverCrop": {
+        "zoom": 1,
+        "x": 43.31541267421603,
+        "y": 50
+      }
     }
   ],
-  "revision": 1797719559108
+  "revision": 1797720624492
 }
