@@ -8,15 +8,13 @@ import {NewsArticle} from "../components/news-article";
 
 import {EventGallery} from "../components/event-gallery";
 
-const aboutParagraphs = [
-  "Diaspora East Cinema is an Amsterdam-based curatorial collective and exchange platform active across the Netherlands. We focus on Sinophone, Southeast Asian, and broader Asian images. Our practices include curated screenings, workshops, Q&As, film reviews, filmmaker interviews, and ongoing coverage of international film festivals.",
-  "For us, “diaspora” carries two meanings. First, it refers to the independent films we present that exist outside mainstream systems; as they travel across borders, they navigate different regions, histories, and political realities. Our mission is to let them be seen.",
-  "“Diaspora” also speaks to the communities we aim to connect. Our team is shaped by diverse migration paths, and our work is rooted in the lived experience of navigating complex cultural contexts in Europe. Beyond the screen, we envision Diaspora East Cinema as a space for gathering and reflection - a place where people find resonance through the moving image."
-];
+const defaultAboutText = "Diaspora East Cinema is an Amsterdam-based curatorial collective. We are passionate about Sinophone as well as the broader terrains of East Asian and Asian cinema, with a particular (though not exclusive) interest in works that challenge the boundaries of mainstream production and distribution.\n\nThrough the mobility and intangibility of the cinematic screen, seemingly unbound by geography, we bring together filmmakers, cinephiles, and communities through screenings, discussions, film criticism, interviews, and coverage of international film festivals. The word diaspora speaks to the communities we bring together, shaped by diverse histories of migration and the nuanced complexities of displaced life in Europe.";
 const sections = [["about","ABOUT US"],["news","NEWS"],["past","ARCHIVE"],["contact","CONTACT"]];
 const contactEmail = "info@decinema.nl";
 
 export default function Archive() {
+  const [aboutText,setAboutText]=useState(defaultAboutText);
+  const aboutParagraphs=aboutText.split(/\n\s*\n/).filter(paragraph=>paragraph.trim());
   const [aboutImage,setAboutImage]=useState<AboutImage>(defaultAboutImage);
   const [published,setPublished]=useState<Entry[]>(initialEntries);
   const [detail,setDetail]=useState<string|null>(null);
@@ -87,7 +85,7 @@ export default function Archive() {
 
   useEffect(()=>{
     fetch(import.meta.env.BASE_URL+"archive.json",{cache:"no-store"})
-      .then(async response=>{if(!response.ok)throw new Error("Could not refresh the archive.");const data=await response.json();if(!Array.isArray(data.entries))throw new Error("Could not refresh the archive.");setPublished(data.entries);setAboutImage(data.aboutImage||defaultAboutImage);})
+      .then(async response=>{if(!response.ok)throw new Error("Could not refresh the archive.");const data=await response.json();if(!Array.isArray(data.entries))throw new Error("Could not refresh the archive.");setPublished(data.entries);setAboutImage(data.aboutImage||defaultAboutImage);setAboutText(typeof data.aboutText==="string"?data.aboutText:defaultAboutText);})
       .catch(()=>setError("Showing the saved archive. The latest entries could not be loaded."));
   },[]);
 
